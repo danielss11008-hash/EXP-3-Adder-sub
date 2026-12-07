@@ -153,13 +153,6 @@ The design was compiled and simulated, and the functionality was verified using 
 ### Output
 <img width="1407" height="707" alt="image" src="https://github.com/user-attachments/assets/9c67c19d-50cf-41a8-bc70-f0a42d715563" />
 
-**Simulation Terminal Output:**
-```text
-Time=0 A=0 B=0 | Sum=0 Carry=0 | Diff=0 Borrow=0
-Time=10 A=0 B=1 | Sum=1 Carry=0 | Diff=1 Borrow=1
-Time=20 A=1 B=0 | Sum=1 Carry=0 | Diff=1 Borrow=0
-Time=30 A=1 B=1 | Sum=0 Carry=1 | Diff=0 Borrow=0
-```
 
 ### Viva-Voce Questions
 - What is a Half Adder, and what are its limitations compared to a Full Adder?
