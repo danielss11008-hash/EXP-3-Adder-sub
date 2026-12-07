@@ -151,7 +151,7 @@ The Half Adder and Half Subtractor were realized using Verilog HDL:
 The design was compiled and simulated, and the functionality was verified using waveform analysis, matching the expected truth table.
 
 ### Output
-![Half Adder and Half Subtractor Waveform](output_waveform.png)
+<img width="1407" height="707" alt="image" src="https://github.com/user-attachments/assets/9c67c19d-50cf-41a8-bc70-f0a42d715563" />
 
 **Simulation Terminal Output:**
 ```text
